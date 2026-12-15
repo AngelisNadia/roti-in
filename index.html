@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roti.In</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            brand: '#18372A',
+            brandDark: '#10261D',
+            brandSoft: '#EBF2EE',
+            champagne: '#C5A059',
+            surface: '#FAFAF9',
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="bg-white text-stone-900 font-sans antialiased selection:bg-[#18372A] selection:text-white overflow-x-hidden">
+
+  <!-- FLOATING PILL NAVBARR -->
+  <header class="fixed top-4 inset-x-0 z-50 px-4 sm:px-6">
+    <div
+      id="navbar-pill"
+      class="max-w-5xl mx-auto px-5 h-14 rounded-full bg-white border border-stone-200/80 shadow-md shadow-stone-950/5 flex items-center justify-between transition-all duration-300"
+    >
+      <a href="#ringkasan" class="flex items-center gap-2.5 group">
+        <img src="assets/images/logo.png" style="width: 120px;">
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-xs sm:text-sm font-medium text-stone-600">
+        <a href="#ringkasan" class="nav-link hover:text-[#18372A]">Ringkasan</a>
+        <a href="#tools" class="nav-link hover:text-[#18372A]">Tools</a>
+        <a href="#empathize" class="nav-link hover:text-[#18372A]">Empathize</a>
+        <a href="#ideate" class="nav-link hover:text-[#18372A]">Ideate</a>
+        <a href="#prototipe" class="nav-link hover:text-[#18372A]">Prototipe</a>
+        <a href="#test" class="nav-link hover:text-[#18372A]">Test</a>
+        <a href="#profil" class="nav-link hover:text-[#18372A]">Profil</a>
+      </nav>
+
+      <a
+        href="#prototipe"
+        class="magnetic-btn px-4 py-2 rounded-full bg-[#18372A] text-white text-xs font-semibold hover:bg-[#10261D]"
+      >
+        Coba Prototipe
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO (WAVE SPLIT) -->
+  <section id="ringkasan" class="relative bg-white">
+    <div class="relative bg-[#18372A] pt-24 sm:pt-28 pb-24 sm:pb-32 overflow-hidden">
+      <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 rounded-full bg-[#10261D]"></div>
+      <div class="pointer-events-none absolute top-28 -left-20 w-72 h-72 rounded-full bg-[#1F4535]"></div>
+
+      <div class="relative max-w-5xl mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 items-end justify-items-center max-w-4xl mx-auto">
+          <div class="device-float hidden md:flex flex-col items-center translate-y-6">
+            <div class="w-56 rounded-[2rem] border-[3px] border-[#EBF2EE]/30 bg-white overflow-hidden shadow-2xl shadow-black/25">
+              <img src="assets/images/search-menu.png" alt="Telusuri Menu" class="w-full h-auto block object-cover" />
+            </div>
+          </div>
+
+          <div class="device-float flex flex-col items-center">
+            <div class="w-60 sm:w-64 rounded-[2.2rem] border-[3px] border-[#C5A059] bg-white overflow-hidden shadow-2xl shadow-black/30">
+              <img src="assets/images/beranda.png" alt="Beranda Roti.In" class="w-full h-auto block object-cover" />
+            </div>
+          </div>
+
+          <div class="device-float hidden md:flex flex-col items-center translate-y-8">
+            <div class="w-56 rounded-[2rem] border-[3px] border-[#EBF2EE]/30 bg-white overflow-hidden shadow-2xl shadow-black/25">
+              <img src="assets/images/detail-produk.png" alt="Detail Produk" class="w-full h-auto block object-cover" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Wave Divider -->
+      <div class="pointer-events-none absolute bottom-0 inset-x-0 leading-none">
+        <svg class="w-full h-16 sm:h-28 md:h-36 block" viewBox="0 0 1440 160" fill="none" preserveAspectRatio="none">
+          <path d="M0,32 C340,-18 680,145 1120,128 C1280,122 1380,95 1440,74 L1440,160 L0,160 Z" fill="#FFFFFF" />
+        </svg>
+      </div>
+    </div>
+
+    <div class="relative max-w-5xl mx-auto px-6 pb-16 sm:pb-20">
+      <!-- Floating Badge Kiri -->
+      <div class="float-badge touch-card relative sm:absolute -top-12 sm:-top-24 left-0 sm:left-6 z-20 inline-flex items-center gap-3.5 px-4 py-3 rounded-2xl bg-white border border-stone-200/90 shadow-lg shadow-stone-900/8 mb-4 sm:mb-0">
+        <span class="w-10 h-10 rounded-full bg-[#18372A] text-[#EBF2EE] flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+            <line x1="6" y1="2" x2="6" y2="4" />
+            <line x1="10" y1="2" x2="10" y2="4" />
+            <line x1="14" y1="2" x2="14" y2="4" />
+          </svg>
+        </span>
+        <div class="pr-1">
+          <p class="text-xs sm:text-sm font-bold text-stone-900 leading-tight">Pesanan Meja 04</p>
+          <p class="text-[11px] text-stone-500 mt-0.5">Dine-In • Tanpa Antre</p>
+        </div>
+        <span class="w-6 h-6 rounded-full bg-[#C5A059] text-[#10261D] font-extrabold text-xs flex items-center justify-center -mr-1">+</span>
+      </div>
+
+      <!-- Floating Badge Kanan -->
+      <div class="float-badge touch-card hidden sm:inline-flex items-center gap-3.5 px-4 py-3 rounded-2xl bg-white border border-stone-200/90 shadow-lg shadow-stone-900/8 absolute -top-12 right-6 z-20">
+        <div class="flex -space-x-2.5">
+          <img src="assets/images/beranda.png" alt="Layar 1" class="w-8 h-8 rounded-full object-cover ring-2 ring-white bg-[#EBF2EE]" />
+          <img src="assets/images/search-menu.png" alt="Layar 2" class="w-8 h-8 rounded-full object-cover ring-2 ring-white bg-[#EBF2EE]" />
+          <img src="assets/images/detail-produk.png" alt="Layar 3" class="w-8 h-8 rounded-full object-cover ring-2 ring-white bg-[#EBF2EE]" />
+        </div>
+        <div>
+          <p class="text-xs sm:text-sm font-extrabold text-stone-900 leading-tight">12+ Layar</p>
+          <p class="text-[11px] text-stone-500 mt-0.5">Alur Dine-In Lengkap</p>
+        </div>
+      </div>
+
+      <!-- Split Hero Bawah -->
+      <div class="pt-2 sm:pt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+        <div class="lg:col-span-7 reveal">
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-stone-900 leading-[1.12]">
+            Pesan roti &amp; kopi<br />langsung dari meja.
+          </h1>
+          <p class="mt-3 max-w-md text-sm sm:text-base text-stone-500">
+            Studi kasus UI/UX aplikasi pemesanan makanan khusus <em>dine-in</em>.
+          </p>
+
+          <div class="mt-6 flex flex-wrap items-center gap-3">
+            <a href="#empathize" class="magnetic-btn px-6 py-3 rounded-full bg-[#18372A] text-white text-xs sm:text-sm font-semibold hover:bg-[#10261D]">
+              Eksplorasi
+            </a>
+            <a href="#prototipe" class="magnetic-btn px-6 py-3 rounded-full bg-white border border-stone-300 text-stone-800 text-xs sm:text-sm font-semibold hover:border-[#18372A] hover:text-[#18372A]">
+              Coba Prototipe
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 reveal flex items-center justify-between sm:justify-start lg:justify-end gap-6 sm:gap-8 pt-4 lg:pt-0 border-t lg:border-t-0 border-stone-100">
+          <div class="stat-inline flex items-center gap-2.5">
+            <span class="text-2xl sm:text-3xl font-extrabold tracking-tight text-stone-900">100%</span>
+            <span class="text-[11px] leading-tight text-stone-500 font-medium">Task<br />Success</span>
+          </div>
+          <div class="stat-inline flex items-center gap-2.5">
+            <span class="text-2xl sm:text-3xl font-extrabold tracking-tight text-stone-900">42dtk</span>
+            <span class="text-[11px] leading-tight text-stone-500 font-medium">Waktu<br />Pesan</span>
+          </div>
+          <div class="stat-inline flex items-center gap-2.5">
+            <span class="text-2xl sm:text-3xl font-extrabold tracking-tight text-stone-900">6,5/7</span>
+            <span class="text-[11px] leading-tight text-stone-500 font-medium">Skor<br />SEQ</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOLS -->
+  <section id="tools" class="relative bg-[#FAFAF9] pt-14 pb-24">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-7">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#18372A]">Ekosistem</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-stone-900 mt-1">Tools Desain</h2>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <button
+          type="button"
+          data-tool="figma"
+          aria-pressed="true"
+          class="tool-card tilt-card touch-card active w-full text-left p-5 sm:p-6 rounded-[1.75rem] border-2 border-[#18372A] bg-white flex items-center justify-between"
+        >
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-[#FAFAF9] border border-stone-200 flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 38 57" fill="none">
+                <path d="M19 28.5A9.5 9.5 0 1 1 28.5 19 9.5 9.5 0 0 1 19 28.5Z" fill="#1ABCFE"/>
+                <path d="M9.5 47.5A9.5 9.5 0 0 1 19 38v9.5a9.5 9.5 0 0 1-9.5 0Z" fill="#0ACF83"/>
+                <path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19Z" fill="#FF7262"/>
+                <path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5Z" fill="#F24E1E"/>
+                <path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5Z" fill="#A259FF"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-base font-extrabold text-stone-900">Figma</h3>
+              <p class="text-xs text-stone-500 mt-0.5">UI Kit, Komponen &amp; Prototipe</p>
+            </div>
+          </div>
+          <span class="tool-indicator w-7 h-7 rounded-full bg-[#18372A] text-white text-xs font-bold flex items-center justify-center">✓</span>
+        </button>
+
+        <button
+          type="button"
+          data-tool="figjam"
+          aria-pressed="false"
+          class="tool-card tilt-card touch-card w-full text-left p-5 sm:p-6 rounded-[1.75rem] border-2 border-stone-200 bg-white flex items-center justify-between"
+        >
+          <div class="flex items-center gap-4">
+            <div class="w-12 h-12 rounded-2xl bg-[#EBF2EE] text-[#18372A] flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                <path d="M10 6.5h4a2 2 0 0 1 2 2v5.5" />
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-base font-extrabold text-stone-900">FigJam</h3>
+              <p class="text-xs text-stone-500 mt-0.5">Riset, Affinity &amp; User Flow</p>
+            </div>
+          </div>
+                    <span class="tool-indicator w-7 h-7 rounded-full bg-[#18372A] text-white text-xs font-bold flex items-center justify-center">✓</span>
+        </button>
+      </div>
+
+      <!-- Strip Output Aktif -->
+      <div id="tool-detail-panel" class="mt-4 px-5 py-3.5 rounded-full bg-white border border-stone-200/90 inline-flex items-center gap-3 text-xs sm:text-sm text-stone-700 shadow-xs">
+        <span class="w-2 h-2 rounded-full bg-[#C5A059] shrink-0"></span>
+        <span id="tool-detail-desc" class="font-medium">Wireframe & Prototype</span>
+      </div>
+    </div>
+
+    <!-- Wave ke Empathize (#EBF2EE) -->
+    <div class="pointer-events-none absolute bottom-0 inset-x-0 leading-none">
+      <svg class="w-full h-14 sm:h-24 block" viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none">
+        <path d="M0,70 C420,120 960,10 1440,65 L1440,120 L0,120 Z" fill="#EBF2EE" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- 01 EMPATHIZE -->
+  <section id="empathize" class="relative bg-[#EBF2EE] pt-8 pb-24">
+    <div class="max-w-5xl mx-auto px-6">
+      <!-- Empathize Paling Atas & Tagline Singkat -->
+      <div class="reveal flex flex-col items-center text-center max-w-xl mx-auto mb-10">
+        <span class="px-4 py-1.5 rounded-full bg-[#18372A] text-[#EBF2EE] text-xs font-extrabold uppercase tracking-widest shadow-xs">
+          Empathize
+        </span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-stone-900 mt-4 leading-tight">
+          Menggali Hambatan Pelanggan Dine-In
+        </h2>
+        <p class="mt-2.5 text-sm sm:text-base text-stone-600">
+          Menelusuri kendala pengunjung kafe saat memesan di jam sibuk.
+        </p>
+
+        <div class="mt-4 flex flex-wrap justify-center gap-2">
+          <span class="chip-lift px-3.5 py-1 rounded-full bg-white text-xs font-semibold text-stone-800 shadow-xs">Observasi</span>
+          <span class="chip-lift px-3.5 py-1 rounded-full bg-white text-xs font-semibold text-stone-800 shadow-xs">Interview</span>
+          <span class="chip-lift px-3.5 py-1 rounded-full bg-white text-xs font-semibold text-stone-800 shadow-xs">Affinity Diagram</span>
+        </div>
+      </div>
+
+      <!-- 3 Kartu Masalah Utama -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8">
+        <!-- Kartu 1 -->
+        <div class="reveal tilt-card touch-card p-6 rounded-[1.75rem] bg-white border border-stone-200/80 shadow-xs flex flex-col items-center text-center">
+          <div class="w-12 h-12 rounded-2xl bg-[#18372A] text-[#EBF2EE] flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="13" r="8" />
+              <path d="M12 9v4l2 2" />
+              <path d="M5 3 2 6" />
+              <path d="m22 6-3-3" />
+            </svg>
+          </div>
+          <h3 class="text-base font-extrabold text-stone-900">
+            Menunggu Pelayan &amp; Antre
+          </h3>
+          <p class="mt-2 text-xs sm:text-sm text-stone-600 leading-relaxed">
+            Ketika suasana kafe sedang ramai, pelanggan harus menunggu staf menghampiri meja atau berdiri mengantre di kasir hanya untuk menambah pesanan.
+          </p>
+        </div>
+
+        <!-- Kartu 2 -->
+        <div class="reveal tilt-card touch-card p-6 rounded-[1.75rem] bg-white border border-stone-200/80 shadow-xs flex flex-col items-center text-center">
+          <div class="w-12 h-12 rounded-2xl bg-[#EBF2EE] text-[#18372A] border border-[#18372A]/15 flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+              <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+              <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+              <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+              <rect x="7" y="7" width="10" height="10" rx="1" />
+            </svg>
+          </div>
+          <h3 class="text-base font-extrabold text-stone-900">
+            Akses QR Meja Terhambat
+          </h3>
+          <p class="mt-2 text-xs sm:text-sm text-stone-600 leading-relaxed">
+            Kode QR di meja tidak selalu langsung terbaca kamera ponsel akibat kondisi cahaya yang redup maupun permukaan stiker yang terlipat.
+          </p>
+        </div>
+
+        <!-- Kartu 3 -->
+        <div class="reveal tilt-card touch-card p-6 rounded-[1.75rem] bg-white border border-stone-200/80 shadow-xs flex flex-col items-center text-center">
+          <div class="w-12 h-12 rounded-2xl bg-[#C5A059] text-[#10261D] flex items-center justify-center mb-4">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+            </svg>
+          </div>
+          <h3 class="text-base font-extrabold text-stone-900">
+            Varian Menu Sulit Dipilah
+          </h3>
+          <p class="mt-2 text-xs sm:text-sm text-stone-600 leading-relaxed">
+            Susunan menu yang panjang tanpa fitur penyaring membuat pelanggan perlu waktu lebih lama untuk membandingkan pilihan roti, pastry, dan kopi.
+          </p>
+        </div>
+      </div>
+
+      <!-- Kanvas FigJam + Floating Pill Badge -->
+      <div class="reveal relative">
+        <div class="rounded-[2rem] border-2 border-white bg-white overflow-hidden shadow-lg shadow-[#18372A]/8">
+          <iframe
+            class="w-full h-[380px] border-0 block"
+            src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fboard%2FReEVMA7MgnRFQDprIXaJEV%2FYUDI-KOS%3Fnode-id%3D10-6246%26t%3DWPeRbE5LzCbdHh20-1"
+            allowfullscreen
+            loading="lazy"
+            title="Empathize FigJam"
+          ></iframe>
+        </div>
+
+        <div class="float-badge touch-card inline-flex items-center gap-3 px-4 py-2.5 rounded-2xl bg-white border border-stone-200/90 shadow-md -mt-6 ml-5 relative z-10">
+          <span class="w-7 h-7 rounded-full bg-[#18372A] text-[#C5A059] text-xs font-extrabold flex items-center justify-center">FJ</span>
+          <div>
+            <p class="text-xs font-bold text-stone-900">Empathize Board</p>
+            <p class="text-[10px] text-stone-500">Geser &amp; zoom langsung</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wave ke Ideate (#FFFFFF) -->
+    <div class="pointer-events-none absolute bottom-0 inset-x-0 leading-none">
+      <svg class="w-full h-14 sm:h-24 block" viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none">
+        <path d="M0,45 C480,125 980,0 1440,55 L1440,120 L0,120 Z" fill="#FFFFFF" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- 02 IDEATE -->
+  <section id="ideate" class="relative bg-white pt-8 pb-24">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-7">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#18372A]">Ideate</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-stone-900 mt-1">Eksplorasi &amp; Sistem UI</h2>
+        </div>
+
+        <div class="inline-flex p-1.5 rounded-full bg-[#FAFAF9] border border-stone-200 gap-1" role="tablist">
+          <button type="button" data-ideate="lofi" class="ideate-tab active px-4 py-2 rounded-full bg-[#18372A] text-white text-xs font-semibold transition-all">Lo-Fi</button>
+          <button type="button" data-ideate="userflow" class="ideate-tab px-4 py-2 rounded-full text-stone-600 hover:text-stone-900 text-xs font-semibold transition-all">User Flow</button>
+          <button type="button" data-ideate="uikit" class="ideate-tab px-4 py-2 rounded-full text-stone-600 hover:text-stone-900 text-xs font-semibold transition-all">UI Kit</button>
+        </div>
+      </div>
+
+      <div class="reveal relative">
+        <div class="rounded-[2rem] border border-stone-200 bg-white overflow-hidden shadow-lg shadow-stone-900/5">
+          <iframe
+            id="ideate-figma-iframe"
+            class="w-full h-[460px] border-0 block"
+            src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FV94mJkLoC4PP3IPaXNmoUC%2FRoti.In%3Fnode-id%3D185-1288%26t%3DcnNgS52lwN7wrZby-1"
+            allowfullscreen
+            loading="lazy"
+            title="Ideate Figma"
+          ></iframe>
+        </div>
+
+        <!-- Floating Status Pill (Tanpa Tombol ke Figma) -->
+        <div class="float-badge touch-card inline-flex items-center gap-3 px-4 py-2.5 rounded-2xl bg-white border border-stone-200/90 shadow-md -mt-6 ml-5 relative z-10">
+          <span class="w-2.5 h-2.5 rounded-full bg-[#18372A]"></span>
+          <span id="ideate-preview-title" class="text-xs font-bold text-stone-900">Low-Fidelity Sketches</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wave ke Prototype (#18372A) -->
+    <div class="pointer-events-none absolute bottom-0 inset-x-0 leading-none">
+      <svg class="w-full h-16 sm:h-24 block" viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none">
+        <path d="M0,30 C380,115 1020,5 1440,75 L1440,120 L0,120 Z" fill="#18372A" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- 03 PROTOTYPE (DARK FOREST SHOWCASE BAND) -->
+  <section id="prototipe" class="relative bg-[#18372A] pt-8 pb-28 sm:pb-36 overflow-hidden">
+    <div class="pointer-events-none absolute -right-24 top-12 w-80 h-80 rounded-full bg-[#10261D]"></div>
+
+    <div class="relative max-w-5xl mx-auto px-6">
+      <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-7">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#C5A059]">Prototype</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white mt-1">Prototipe Interaktif</h2>
+        </div>
+
+        <span class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#10261D] border border-[#C5A059]/35 text-xs font-semibold text-[#EBF2EE] self-start sm:self-auto">
+          <span class="w-2 h-2 rounded-full bg-[#C5A059]"></span>
+          Tap langsung di layar
+        </span>
+      </div>
+
+      <div class="reveal rounded-[2rem] border-2 border-[#C5A059]/50 bg-white overflow-hidden shadow-2xl shadow-black/30">
+        <iframe
+          class="w-full h-[540px] border-0 block"
+          src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Fproto%2FV94mJkLoC4PP3IPaXNmoUC%2FRoti.In%3Fnode-id%3D40-65%26t%3DcnNgS52lwN7wrZby-1"
+          allowfullscreen
+          loading="lazy"
+          title="Prototipe Roti.In"
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- Wave ke Test (#FFFFFF) -->
+    <div class="pointer-events-none absolute bottom-0 inset-x-0 leading-none">
+      <svg class="w-full h-16 sm:h-28 block" viewBox="0 0 1440 150" fill="none" preserveAspectRatio="none">
+        <path d="M0,35 C340,-15 700,135 1140,118 C1290,112 1380,88 1440,68 L1440,150 L0,150 Z" fill="#FFFFFF" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- 04 TEST (FLOATING TESTER BADGE + INLINE METRICS + DOKUMENTASI) -->
+  <section id="test" class="relative bg-white pb-24">
+    <div class="relative max-w-5xl mx-auto px-6">
+      <!-- Floating Badge Tester (Straddling Wave Crest) -->
+      <div class="float-badge touch-card relative sm:absolute -top-12 sm:-top-24 left-0 sm:left-6 z-20 inline-flex items-center gap-3.5 px-4 py-3 rounded-2xl bg-white border border-stone-200/90 shadow-lg shadow-stone-900/8 mb-4 sm:mb-0">
+        <div class="w-11 h-11 rounded-full bg-[#EBF2EE] text-[#18372A] font-extrabold text-sm overflow-hidden flex items-center justify-center shrink-0 ring-2 ring-[#18372A]/15">
+          <img
+            src="assets/images/tester-profile.jpg"
+            alt="Sekar Purwita Asri"
+            class="w-full h-full object-cover"
+            onerror="this.style.display='none'; document.getElementById('tester-photo-fallback').classList.remove('hidden');"
+          />
+          <span id="tester-photo-fallback" class="hidden">SP</span>
+        </div>
+        <div class="pr-1">
+          <p class="text-xs sm:text-sm font-bold text-stone-900 leading-tight">Sekar Purwita Asri, 20</p>
+          <p class="text-[11px] text-stone-500 mt-0.5">Mahasiswi • Partisipan Usability Test</p>
+        </div>
+        <span class="w-6 h-6 rounded-full bg-[#18372A] text-[#C5A059] font-extrabold text-xs flex items-center justify-center -mr-1">✓</span>
+      </div>
+
+      <!-- Split Header Test + 3 Metrik Inline -->
+      <div class="pt-2 sm:pt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-end mb-10">
+        <div class="lg:col-span-6 reveal">
+          <span class="text-xs font-bold uppercase tracking-widest text-[#18372A]">Test</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-stone-900 mt-1">
+            Validasi &amp; Iterasi
+          </h2>
+        </div>
+
+        <div class="lg:col-span-6 reveal flex items-center justify-between sm:justify-start lg:justify-end gap-6 sm:gap-8">
+          <div class="stat-inline flex items-center gap-2.5">
+            <span class="text-2xl sm:text-3xl font-extrabold text-stone-900">100%</span>
+            <span class="text-[11px] leading-tight text-stone-500 font-medium">Task<br />Success</span>
+          </div>
+          <div class="stat-inline flex items-center gap-2.5">
+            <span class="text-2xl sm:text-3xl font-extrabold text-stone-900">42dtk</span>
+            <span class="text-[11px] leading-tight text-stone-500 font-medium">Rata-rata<br />Durasi</span>
+          </div>
+          <div class="stat-inline flex items-center gap-2.5">
+            <span class="text-2xl sm:text-3xl font-extrabold text-stone-900">6,5/7</span>
+            <span class="text-[11px] leading-tight text-stone-500 font-medium">Skor<br />SEQ</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Grid Dokumentasi Pengujian + 2 Kartu Iterasi -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+        <!-- Kartu Foto Dokumentasi Usability Testing -->
+        <div class="lg:col-span-5 reveal flex flex-col">
+          <button
+            type="button"
+            id="open-test-photo"
+            aria-label="Perbesar foto dokumentasi usability testing"
+            class="tilt-card touch-card group relative w-full h-full min-h-[270px] rounded-[1.75rem] border-2 border-stone-200/90 bg-[#FAFAF9] overflow-hidden shadow-sm text-left cursor-zoom-in"
+          >
+            <img
+              src="assets/images/test.jpeg"
+              alt="Dokumentasi sesi usability testing prototipe Roti.In"
+              class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+            />
+
+            <!-- Floating Pill Keterangan di Bawah Foto -->
+            <div class="absolute bottom-3.5 inset-x-3.5 flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-2xl bg-white/95 backdrop-blur-xs border border-stone-200/90 shadow-md">
+              <div class="flex items-center gap-2.5 min-w-0">
+                <span class="w-2.5 h-2.5 rounded-full bg-[#18372A] shrink-0"></span>
+                <div class="truncate">
+                  <p class="text-xs font-bold text-stone-900 truncate">Dokumentasi Pengujian</p>
+                  <p class="text-[10px] text-stone-500 truncate">Uji langsung prototipe Roti.In</p>
+                </div>
+              </div>
+              <span class="px-2.5 py-1 rounded-full bg-[#EBF2EE] text-[#18372A] text-[10px] font-bold shrink-0">
+                Lihat
+              </span>
+            </div>
+          </button>
+        </div>
+
+        <!-- 2 Kartu Iterasi Ringkas (Feedback -> Perbaikan) -->
+        <div class="lg:col-span-7 flex flex-col justify-between gap-5">
+          <div class="reveal tilt-card touch-card p-6 rounded-[1.75rem] bg-[#FAFAF9] border border-stone-200/90 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-white border border-stone-200 text-[11px] font-bold text-stone-600">Iterasi 01</span>
+              <span class="w-2 h-2 rounded-full bg-[#18372A]"></span>
+            </div>
+            <p class="text-sm font-medium text-stone-600 italic">
+              “Catatan pesanan lebih enak kalau langsung terlihat.”
+            </p>
+            <div class="pt-3 border-t border-stone-200/80 flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-[#18372A] text-white text-xs font-bold flex items-center justify-center shrink-0">→</span>
+              <p class="text-xs sm:text-sm font-bold text-[#18372A]">Catatan &amp; opsi cepat dipindah ke atas</p>
+            </div>
+          </div>
+
+          <div class="reveal tilt-card touch-card p-6 rounded-[1.75rem] bg-[#FAFAF9] border border-stone-200/90 space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-full bg-white border border-stone-200 text-[11px] font-bold text-stone-600">Iterasi 02</span>
+              <span class="w-2 h-2 rounded-full bg-[#C5A059]"></span>
+            </div>
+            <p class="text-sm font-medium text-stone-600 italic">
+              “Nomor meja sebaiknya tampil jelas di keranjang.”
+            </p>
+            <div class="pt-3 border-t border-stone-200/80 flex items-center gap-2.5">
+              <span class="w-6 h-6 rounded-full bg-[#18372A] text-white text-xs font-bold flex items-center justify-center shrink-0">→</span>
+              <p class="text-xs sm:text-sm font-bold text-[#18372A]">Banner nomor meja di atas keranjang</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wave ke Creator & Footer (#EBF2EE) -->
+    <div class="pointer-events-none absolute bottom-0 inset-x-0 leading-none">
+      <svg class="w-full h-14 sm:h-24 block" viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none">
+        <path d="M0,60 C460,125 980,5 1440,55 L1440,120 L0,120 Z" fill="#EBF2EE" />
+      </svg>
+    </div>
+  </section>
+
+  <!-- MODAL PRATINJAU FOTO TESTING -->
+  <div
+    id="test-photo-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center bg-stone-950/75 backdrop-blur-xs p-4 sm:p-6"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Pratinjau Dokumentasi Usability Testing"
+  >
+    <div class="relative max-w-2xl w-full rounded-[2rem] bg-white p-3 border border-stone-200 shadow-2xl">
+      <button
+        type="button"
+        id="close-test-photo"
+        aria-label="Tutup foto"
+        class="absolute -top-3 -right-3 w-9 h-9 rounded-full bg-[#18372A] text-white font-bold text-sm flex items-center justify-center shadow-md hover:bg-[#10261D] cursor-pointer"
+      >
+        ✕
+      </button>
+      <img
+        src="assets/images/test.jpeg"
+        alt="Dokumentasi sesi usability testing prototipe Roti.In"
+        class="w-full max-h-[78vh] object-contain rounded-[1.5rem] bg-stone-100"
+      />
+      <div class="px-3 pt-3 pb-1 flex items-center justify-between text-xs text-stone-600">
+        <span class="font-bold text-stone-900">Sesi Usability Testing — Roti.In</span>
+        <span>Sekar Purwita Asri • Mahasiswi (20)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CREATOR & FOOTER -->
+  <section id="profil" class="bg-[#EBF2EE] pt-8 pb-10">
+    <div class="max-w-3xl mx-auto px-6">
+      <!-- Creator Card Non-Kaku + Floating Role Badge -->
+      <div class="reveal relative">
+        <div class="float-badge touch-card inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-stone-200/90 shadow-md -mb-4 ml-6 relative z-20">
+          <span class="w-2 h-2 rounded-full bg-[#C5A059]"></span>
+          <span class="text-[11px] font-bold text-stone-800">UI/UX Designer</span>
+        </div>
+
+        <div class="creator-card touch-card relative rounded-[2rem] bg-[#18372A] text-white p-6 sm:p-8 border border-[#C5A059]/40 shadow-xl shadow-[#18372A]/12">
+          <div class="flex items-center justify-between gap-4">
+            <div class="flex items-center gap-4 sm:gap-5">
+              <div class="creator-avatar w-16 h-16 sm:w-18 sm:h-18 rounded-2xl bg-[#EBF2EE] text-[#18372A] border-2 border-[#C5A059] overflow-hidden flex items-center justify-center shrink-0">
+                <img
+                  src="assets/images/angelis-profile.jpg"
+                  alt="Angelis Nasta Nadia"
+                  class="w-full h-full object-cover"
+                  onerror="this.style.display='none'; document.getElementById('creator-avatar-fallback').classList.remove('hidden');"
+                />
+                <span id="creator-avatar-fallback" class="hidden text-xl font-extrabold">AN</span>
+              </div>
+
+              <div>
+                <h2 class="text-xl sm:text-2xl font-extrabold tracking-tight text-white">
+                  Angelis Nasta Nadia
+                </h2>
+                <p class="text-xs sm:text-sm font-medium text-[#EBF2EE]/80 mt-0.5">
+                  NIM 254311010
+                </p>
+              </div>
+            </div>
+
+            <a
+              href="#ringkasan"
+              aria-label="Kembali ke atas"
+              class="magnetic-btn w-11 h-11 rounded-full bg-[#EBF2EE] text-[#18372A] hover:bg-[#C5A059] hover:text-[#10261D] flex items-center justify-center font-extrabold shrink-0"
+            >
+              ↑
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Floating Pill Footer (Tanpa Tombol Figma) -->
+      <footer class="mt-8">
+        <div class="rounded-full bg-white border border-stone-200/90 px-6 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-stone-600 shadow-xs">
+          <div class="flex items-center gap-2">
+            <span style="width: 70px;"><img src="assets/images/logo.png"></span>
+            <span class="text-stone-300">•</span>
+            <span>2026</span>
+          </div>
+
+          <div class="flex items-center gap-5 font-medium">
+            <a href="#ringkasan" class="hover:text-[#18372A]">Ringkasan</a>
+            <a href="#ideate" class="hover:text-[#18372A]">Ideate</a>
+            <a href="#prototipe" class="hover:text-[#18372A]">Prototipe</a>
+            <a href="#test" class="hover:text-[#18372A]">Test</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </section>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
